@@ -23,6 +23,7 @@
 
 # セッション引き継ぎ・wiki記録
 - セッション開始時: プロジェクトルートの `.claude/handovers/` を確認し、最新ファイルがあれば読み込む
+  - `/takeover` の実行時は最新を自動で読まず、選んだノートだけを読む
 - セッション終了・区切り: `/handover <テーマ>`（引き継ぎノート＋wikiノート）。途中の気づきを1件だけ残すなら `/handover --save-only <テーマ>`
 - wikiへの書き込み経路は `/handover` に一本化されている（`record-learning` は `/handover` と完全に重複していたため2026-07-26に廃止済み、同じものを作り直さないこと）。vault書き込みの実手順は `~/IKWELL/mybrain/.claude/skills/save/SKILL.md` が正
 
